@@ -24,7 +24,7 @@ deep-learning-for-sports-video-event-detection:
   summary: 从事件定位到精确时刻检测，梳理体育视频理解的任务、数据集与方法边界。
 nba-streaming:
   label: Courtside intelligence
-  summary: 从连续视频流到细粒度篮球解说：先定位完整事件，再理解球员、动作与场景。
+  summary: 连续篮球直播怎样评测？从事件触发、片段边界到身份与动作解说，整理在线约束和结构化指标。
 conmem:
   label: Memory into action
   summary: 不更新模型参数，如何让多智能体系统通过结构化记忆积累经验并调整策略？
@@ -49,3 +49,66 @@ do-llm-agents-have-regret:
 why-agentic-theorem-prover-works:
   label: Searching for a proof
   summary: 有限验证预算下，证明成功率怎样受价值估计误差、数据覆盖与证明长度影响？把 agent 模块接到统计界上。
+basketevent:
+  label: Players and events
+  summary: 把 NBA 事件绑定到负责的球员，并定位关键证据。梳理球员级标签、时间子集与按比赛划分的协议。
+towards-comprehensive-basketball-understanding:
+  artwork: multiview
+  label: Connecting basketball skills
+  summary: BasketballBench 的十类任务怎样组合知识、球员感知和事件理解？看工具技能如何连接中间证据。
+player-centric-multimodal-prompt-generation:
+  label: Names in the action
+  summary: 从球员视觉序列提取身份，再与视频内容交互，生成能叫对名字的篮球解说。
+ltpi:
+  artwork: timeline
+  label: Identity across a match
+  summary: 单摄像机完整足球比赛中的长时身份分配。用阵容约束与拒答代价检查轨迹片段能否关联到正确球员。
+bard:
+  label: Structured basketball events
+  summary: 多动作篮球片段怎样标注？用号码、球队颜色、动作和结果构建结构化标签，并检查问答转换的边界。
+trackid3x3:
+  artwork: multiview
+  label: Tracking three on three
+  summary: 室内、室外与无人机视角下的三人篮球，联合研究跟踪、身份和姿态估计。
+pl-nba:
+  artwork: timeline
+  label: The whole possession
+  summary: 保留完整进攻回合与连续子事件，为事件识别、描述、时间定位和动作预判提供统一数据。
+motip:
+  label: Predicting track identities
+  summary: 将多人关联写成上下文 ID 预测，理解轨迹标签如何通过历史提示延续，以及它与真实球员身份的距离。
+motip2:
+  label: Geometry for association
+  summary: 在训练增强、损失和轨迹表示中加入空间先验，减少外观相似目标间不合理的身份交换。
+from-detection-to-association:
+  label: Features for identity
+  summary: 检测特征怎样适应身份关联？FDTA 用空间、时间和质量感知对比学习增强对象表示的区分度。
+selective-mask-propagation:
+  artwork: multiview
+  label: Focus on hard frames
+  summary: 根据匹配不确定性选择短窗口调用分割模型，检查 mask 纠错、全局关联和计算预算的各自作用。
+deepsport:
+  artwork: rl
+  label: Learning where to look
+  summary: 通过课程 SFT 和 agentic RL 学会主动取帧，结合多来源体育数据检验工具使用与视频推理。
+sports-qa:
+  artwork: timeline
+  label: Questions over actions
+  summary: 从动作属性生成描述、时序、因果和反事实问答，分析时间尺度与题目构造对评测的影响。
+sportu:
+  label: Rules meet video
+  summary: 文本规则题与慢动作视频题共同检查体育理解，区分动作感知、规则应用和解释正确性。
+diffmot:
+  label: Predicting nonlinear motion
+  summary: 用条件扩散模型预测体育场景中的非线性运动，观察急停变向与遮挡对目标关联的影响。
+sportr:
+  artwork: multiview
+  label: Evidence for decisions
+  summary: 从违规识别到判罚推理，再用人工 CoT 与图像区域定位核对模型判断所依据的证据。
+finesports:
+  artwork: timeline
+  label: Actions in finer detail
+  summary: 用层级动作词表和时空 action tube 描述 NBA 里的细粒度过程，连接动作类型、参与者与时间边界。
+disco:
+  label: Identity and action together
+  summary: 解耦球员身份与动作表示，再结合时空上下文生成解说，检查执行者与动作能否正确绑定。
